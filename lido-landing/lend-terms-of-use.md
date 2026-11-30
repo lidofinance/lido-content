@@ -139,7 +139,7 @@ These Terms govern your use of the Lido Lend website and interface identified be
 
 11.3. A security rescue programme applies only to the contracts and rescue activities expressly identified as within its adopted scope. If such a programme covers a Lido Lend contract, it operates on the terms adopted through Lido DAO governance, not under these Terms. Where a Lido Lend contract is designated as in scope of the Safe Harbor Agreement for Whitehats published by the Security Alliance (SEAL), as adopted by the Lido community, you consent, by interacting with that contract through the Interface, to eligible whitehats attempting a rescue of assets you have deposited in it and to any bounty being paid from rescued assets in accordance with that agreement. A bounty paid from your assets may be a taxable disposal for you. Coverage of another Lido product or an asset used as collateral does not, by itself, establish coverage of Lido Lend. A rescue may fail or delay access to assets and does not guarantee recovery.
 
-11.4. If you discover a vulnerability in the Interface or the Protocol, you must not exploit it and should report it promptly through [https://immunefi.com/bug-bounty/lido/information](https://immunefi.com/bug-bounty/lido/information). Any testing must not put other users' assets at risk.
+11.4. If you discover a vulnerability in the Interface or the Protocol, you must not exploit it and should report it promptly through [https://immunefi.com/bug-bounty/lido-lend/information/](https://immunefi.com/bug-bounty/lido-lend/information/). Any testing must not put other users' assets at risk.
 
 
 ### 12. Wallets and authorised automation

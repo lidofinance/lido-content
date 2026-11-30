@@ -5,28 +5,25 @@ categories:
       - id: what-is-lido-lend
         question: What is Lido Lend?
         answer: >-
-          Lido Lend is a set of isolated, on-chain lending markets, with a single collateral asset, administered by the Lido DAO. It is carefully designed for established, long-term looping trades, and to provide both borrowers and lenders with long-term peace of mind.
-      - id: how-is-lido-lend-different
-        question: How is Lido Lend different from other protocols?
+          Lido Lend is an on-chain lending market built on a modified fork of Morpho Blue, designed with a novel set of security-forward safeguards that benefit both lenders and borrowers. It is designed around isolated lending markets and governed by the Lido DAO.
+      - id: why-lido-lend
+        question: Why Lido Lend?
         answer: >-
-          Lido Lend introduces a resilient standard for isolated lending markets, built to minimize volatilities and complexities that emerge with advanced borrowing strategies. Specifically, Lido Lend introduces a number of unique features carefully designed to protect users:
-
-
-          * **Isolated markets:** Isolated, self-contained markets that are built around correlated assets and protected from exposure to generalized market stress.
-
-          * **Stronger lender protection:** Protection against unscreened collateral through the **Guardian Committee**, reducing the risk of tainted assets creating market-wide contagion.
-
-          * **Liquidity under stress:** If loan-asset liquidity is exhausted, **Fallback Exits** provides lenders with a guaranteed exit path into the underlying collateral.
-
-          * **Controlled turbulence:** Defined, in-built user and market protections in case of severe collateral or oracle events.
-
-          * **Mechanism, not discretion:** All security mechanisms - from collateral activation to rate ceilings, Fallback Exits and emergency controls - are transparently verifiable and enforced by code.
+          Lido Lend is built for lenders who are long-term, passive holders of on-chain assets looking for rewards without exposure to hidden risks. It applies the same opinionated, security-first approach that made stETH the bedrock collateral of Ethereum DeFi, and draws on Lido contributors' six years of building critical infrastructure with zero major security incidents.
+      - id: what-are-fallback-exits
+        question: What are Fallback Exits?
+        answer: >-
+          Fallback Exits provide lenders with a secure and predictable liquidity exit path in times of turbulence. When loan asset liquidity is insufficient, lenders across Lido Lend can use borrower collateral to supplement withdrawal requests.
+      - id: what-is-the-guardian-security-council
+        question: What is the Guardian Security Council?
+        answer: >-
+          The Guardian Security Council (GSC) is a screening mechanism built to help protect Lido Lend markets, specifically lenders, from tainted or stolen assets.
+      - id: what-are-turbulence-controls
+        question: What are Turbulence Controls?
+        answer: >-
+          Turbulence Controls are a set of mechanisms designed to mitigate the impact of severe collateral events, including hacked or stolen collateral, dirty-flow/dusting attacks, and liquidity crunches. They work per market through a 'Market Freeze', which stops new borrowing, and a 'Market Pause', which blocks every market action for a limited period.
       - id: which-markets-are-available
-        question: Which markets are available?
+        question: What markets are available on Lido Lend?
         answer: >-
-          Lido Lend markets are built exclusively around correlated assets. The first market proposed is WETH against wstETH. Collateral is valued using the wstETH/stETH accounting rate reported by the wstETH contract, with no secondary-market price. Further market expansions will be announced in the near future.
-      - id: why-was-lido-lend-created
-        question: Why was Lido Lend created?
-        answer: >-
-          Lido launched in the fall of 2020 with a mission to create a foundational building block for the Ethereum DeFi stack. Whilst the original vision for Lido has been a resounding success, with $20b+ TVL across numerous stakers, premier DeFi integrations and global institutions, recent lending exploits have made clear the need for increasingly narrow lending market structures built to protect both lenders and borrowers alike. This ideology is what underpins Lido Lend.
+          The first Lido Lend market is WETH / wstETH. Its market parameters are set out [here](https://research.lido.fi/t/unveiling-lido-lend-security-first-lending/11987/78#p-27346-lido-lend-weth-wsteth-market-parameters-1). Further market expansions will be announced in the near future.
 ---
