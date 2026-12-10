@@ -48,6 +48,16 @@ Before setting up the project, ensure you have the following installed:
     ```
 3. Access the app by navigating to `http://localhost:<PORT>`, where `<PORT>` is the port number specified in your `.env` file.
 
+## Publishing the production Kubernetes image
+
+Publish a stable SemVer GitHub release from a commit on `main` after both K8s workflows have landed on that branch. The release relay passes the tag to the trusted build, which builds `Dockerfile.k8s` and publishes `registry.prod.k8s-prod.org/team-webexp/lido-content:<release-tag>`. The existing VM release runs on the same release event.
+
+The build uses `REGISTRY_USERNAME` and `HARBOR_PROD_TOKEN` in the `harbor_prod_release` environment, with access to the DHI and VEX credentials. After the build, verify the published digest and its Harbor pull policy before updating the production Helm configuration.
+
+The regular production chart in `helm-charts-webexp/lido-content/values-k8s-prod.yaml` selects release `0.1.0`. Verify that the release includes the K8s workflows and confirm the digest from the prod Harbor push before merging its ArgoCD registration. If the published tag differs, update the chart first.
+
+Within the production cluster, the initial base URL is `http://lido-content.team-webexp.svc.cluster.local`. Caddy serves `/lido-landing/header.md` and `/banners/<file>.md` on port 80 through the Service. For a check from an authenticated workstation, run `kubectl --context <regular-prod-context> -n team-webexp port-forward svc/lido-content 8080:80` and open `http://localhost:8080/lido-landing/header.md`. This deployment uses a private Service. Existing GitHub Pages links keep the public `/lido-content/` prefix.
+
 ## Variables
 
 There are a few variables available to use in text:
