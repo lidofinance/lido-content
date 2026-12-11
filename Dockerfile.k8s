@@ -9,4 +9,6 @@ COPY Caddyfile /etc/caddy/Caddyfile
 COPY lido-landing ./lido-landing
 COPY banners ./banners
 
+USER 65532
+
 EXPOSE 3000

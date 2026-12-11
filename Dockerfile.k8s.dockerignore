@@ -1,0 +1,6 @@
+**
+!Caddyfile
+!lido-landing/
+!lido-landing/**
+!banners/
+!banners/**
