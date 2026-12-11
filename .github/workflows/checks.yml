@@ -56,4 +56,7 @@ jobs:
           echo Checking explicit domain usage
           ./scripts/check-domain-agnostic.mjs
 
+          echo Checking How Lido Works image paths
+          ./scripts/check-image-paths.mjs
+
           set +e
