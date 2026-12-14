@@ -1,30 +1,11 @@
-FROM caddy:2.7-alpine as building
+FROM dhi.io/caddy:2.11.4@sha256:1b40b4f43bbfada63b22431ec6fec48b50e212abfc1cc5e645948483a656ddcc
 
-RUN apk update && apk upgrade && apk add --no-cache bash="5.2.15-r5"
-RUN mkdir /app
-
+# file_server in the Caddyfile serves the working directory
 WORKDIR /app
 
-COPY . .
-
-
-FROM caddy:2.7-alpine
-
-RUN apk add --no-cache libcap="2.69-r0" && \
-    setcap -r /usr/bin/caddy && \
-    apk del libcap
-
-RUN addgroup -S caddy && \
-    adduser -S caddy -G caddy -h /app
-
-USER caddy
-
-WORKDIR /app
-
-COPY --from=building /app/Caddyfile ./Caddyfile
-COPY --from=building /app/lido-landing ./lido-landing
-COPY --from=building /app/banners ./banners
+# The DHI entrypoint runs `caddy run --config /etc/caddy/Caddyfile`
+COPY Caddyfile /etc/caddy/Caddyfile
+COPY lido-landing ./lido-landing
+COPY banners ./banners
 
 EXPOSE 3000
-
-CMD ["caddy", "run"]
