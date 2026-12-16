@@ -50,7 +50,7 @@ Before setting up the project, ensure you have the following installed:
 
 ## Publishing the production Kubernetes image
 
-Publish a stable SemVer GitHub release from a commit on `main` after both K8s workflows have landed on that branch. The release relay passes the tag to the trusted build, which builds `Dockerfile.k8s` and publishes `registry.prod.k8s-prod.org/team-webexp/lido-content:<release-tag>`. The existing VM release runs on the same release event.
+Publish a stable SemVer GitHub release from a commit on `main` after both K8s workflows have landed on that branch. [The release relay](.github/workflows/run_on_release.yaml) dispatches [the production workflow](.github/workflows/ci-prod-k8s.yml) on `main` with the release tag. The shared Harbor workflow builds `Dockerfile.k8s` and publishes `registry.prod.k8s-prod.org/team-webexp/lido-content:<release-tag>`. The existing VM release runs on the same release event.
 
 The build uses `REGISTRY_USERNAME` and `HARBOR_PROD_TOKEN` in the `harbor_prod_release` environment, with access to the DHI and VEX credentials. After the build, verify the published digest and its Harbor pull policy before updating the production Helm configuration.
 
