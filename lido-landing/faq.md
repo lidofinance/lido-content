@@ -7,7 +7,7 @@ categories:
           tools deployed and functioning on the Ethereum blockchain network. The
           software enables users to mint transferable utility tokens, which
           receive rewards linked to the related validation activities of writing
-          data to the blockchain, while the tokens can be used in other on-chain
+          data to the blockchain, while the tokens can be used in other onchain
           activities.
         id: what-is-lido
       - answer: The Lido protocol batches user tokens to stake with validators and
@@ -36,7 +36,7 @@ categories:
     q&a:
       - question: What is liquid staking?
         answer: Liquid staking protocols allow users to mint a transferable utility
-          token that can be used in on-chain activities while their stake is
+          token that can be used in onchain activities while their stake is
           locked-up while they continue to get staking rewards without
           maintaining any staking infrastructure. Thus it is said to be
           “liquid”.
@@ -333,7 +333,7 @@ categories:
         id: dao-governance-rationale
       - question: How does the Lido governance process work?
         answer: >-
-          Decisions made by the Lido DAO may have on-chain results: either
+          Decisions made by the Lido DAO may have onchain results: either
           immediate transactions or transactions to be made in the future. To
           make sure that those decisions are well-informed, as well as properly
           communicated with the wider community, the governance process in Lido
@@ -441,7 +441,7 @@ categories:
           principles with traditional frameworks such as SOC 2 and ISO 27001.
           However, it was purpose-built for decentralized finance — covering
           smart contract security, key management, validator operations, and
-          on-chain governance, which traditional certifications were not
+          onchain governance, which traditional certifications were not
           designed to assess.
         id: web3soc-vs-soc2-iso
       - question: What security standards does Web3SOC evaluate in DeFi protocols?

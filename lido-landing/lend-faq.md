@@ -5,11 +5,11 @@ categories:
       - id: what-is-lido-lend
         question: What is Lido Lend?
         answer: >-
-          Lido Lend is an on-chain lending market built on a modified fork of Morpho Blue, designed with a novel set of security-forward safeguards that benefit both lenders and borrowers. It is designed around isolated lending markets and governed by the Lido DAO.
+          Lido Lend is an onchain lending market built on a modified fork of Morpho Blue, designed with a novel set of security-forward safeguards that benefit both lenders and borrowers. It is designed around isolated lending markets and governed by the Lido DAO.
       - id: why-lido-lend
         question: Why Lido Lend?
         answer: >-
-          Lido Lend is built for lenders who are long-term, passive holders of on-chain assets looking for rewards. It applies the same opinionated, security-first approach that made stETH the bedrock collateral of Ethereum DeFi, and draws on Lido contributors' six years of building critical infrastructure with zero major security incidents.
+          Lido Lend is built for lenders who are long-term, passive holders of onchain assets looking for rewards. It applies the same opinionated, security-first approach that made stETH the bedrock collateral of Ethereum DeFi, and draws on Lido contributors' six years of building critical infrastructure with zero major security incidents.
       - id: what-are-fallback-exits
         question: What are Fallback Exits?
         answer: >-
