@@ -5,15 +5,15 @@ categories:
       - id: institutional-crypto-staking
         question: What is institutional crypto staking?
         answer: >-
-          Institutional staking is how funds, companies, and treasuries help secure proof-of-stake networks and earn protocol rewards. The Lido Protocol provides **non-custodial liquid staking** for Ethereum, issuing **stETH** that reflects your staked position and accrued rewards with on-chain transparency.
+          Institutional staking is how funds, companies, and treasuries help secure proof-of-stake networks and earn protocol rewards. The Lido Protocol provides **non-custodial liquid staking** for Ethereum, issuing **stETH** that reflects your staked position and accrued rewards with onchain transparency.
       - id: eth-staking-how-it-works
         question: What is institutional Ethereum (ETH) staking and how does it work?
         answer: >-
-          ETH is staked to validators that help secure the Ethereum network. With the Lido Protocol, deposits are pooled and distributed across a diversified validator set; you receive **stETH**, an ERC-20 rebasing token representing your stake and rewards. Rewards accrue on-chain and are reflected in your stETH balance.
+          ETH is staked to validators that help secure the Ethereum network. With the Lido Protocol, deposits are pooled and distributed across a diversified validator set; you receive **stETH**, an ERC-20 rebasing token representing your stake and rewards. Rewards accrue onchain and are reflected in your stETH balance.
       - id: eth-staking-vs-retail
         question: How is institutional ETH staking different from retail?
         answer: >-
-          Institutions typically require stricter governance and operational controls. Liquid staking via **stETH** can slot into existing wallet/custody workflows and treasury processes while providing on-chain transparency and optional liquidity management. The Lido protocol maintains native integrations with leading institutional services providers including [Fireblocks]({{blog_url}}/leverage-steth-on-fireblocks-off-exchange/), [Copper]({{blog_url}}/lido-brings-liquid-staking-to-coppers-clearloop/), and [BitGo]({{blog_url}}/bitgo-becomes-first-us-custodian-to-enable-native-eth-staking-via-lido/).
+          Institutions typically require stricter governance and operational controls. Liquid staking via **stETH** can slot into existing wallet/custody workflows and treasury processes while providing onchain transparency and optional liquidity management. The Lido protocol maintains native integrations with leading institutional services providers including [Fireblocks]({{blog_url}}/leverage-steth-on-fireblocks-off-exchange/), [Copper]({{blog_url}}/lido-brings-liquid-staking-to-coppers-clearloop/), and [BitGo]({{blog_url}}/bitgo-becomes-first-us-custodian-to-enable-native-eth-staking-via-lido/).
       - id: liquid-staking-vs-inhouse-validators
         question: What is the main difference between liquid staking (stETH) and running validators in-house?
         answer: >-
@@ -38,7 +38,7 @@ categories:
       - id: validator-performance-slashing
         question: How does the Lido protocol address validator performance and slashing risk?
         answer: >-
-          Stake is distributed via the Staking Router across modules (Curated, Simple DVT, CSM) and diverse operators. DVT clusters improve fault tolerance; the Deposit Security Module (DSM) protects deposit flows; and on-chain oracles/monitoring support daily accounting. This design aims to reduce correlated risks and support high validator performance over time.
+          Stake is distributed via the Staking Router across modules (Curated, Simple DVT, CSM) and diverse operators. DVT clusters improve fault tolerance; the Deposit Security Module (DSM) protects deposit flows; and onchain oracles/monitoring support daily accounting. This design aims to reduce correlated risks and support high validator performance over time.
       - id: validator-client-diversity
         question: How does the Lido  protocol promote validator/client and geographic diversity?
         answer: >-
@@ -68,7 +68,7 @@ categories:
       - id: web3soc-vs-soc2-iso27001
         question: What is the difference between Web3SOC and SOC 2 or ISO 27001 and why does the DAO have Web3SOC instead of those?
         answer: >-
-          Web3SOC follows a point-in-time assessment model and shares structural principles with traditional frameworks such as SOC 2 and ISO 27001. However, it was purpose-built for decentralized finance — covering smart contract security, key management, validator operations, and on-chain governance, which traditional certifications were not designed to assess.
+          Web3SOC follows a point-in-time assessment model and shares structural principles with traditional frameworks such as SOC 2 and ISO 27001. However, it was purpose-built for decentralized finance — covering smart contract security, key management, validator operations, and onchain governance, which traditional certifications were not designed to assess.
       - id: web3soc-due-diligence
         question: How can institutions use Web3SOC for DeFi due diligence?
         answer: >-

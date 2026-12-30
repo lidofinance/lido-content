@@ -98,10 +98,10 @@ rows:
   \_in aggregate. Execution Layer diversity significantly improved as a result
   of [Node Operator commitments to reduce their reliance on Geth as a supermajority client](https://{{research}}/t/ethereum-node-operator-el-diversity-improvement-commitments/6459).
   \_Nethermind remains the dominant Execution Layer client with 39.1% usage, slightly ahead of Geth at 37.0%."
-- scorecard-attribute: "Delegation is enabled in on-chain governance"
+- scorecard-attribute: "Delegation is enabled in onchain governance"
   categories: "Governance"
   self-assessment: "Good"
-  comments: "[The on-chain delegation was enabled]({{vote_url}}/vote/178) in August 2024. Now LDO
+  comments: "[The onchain delegation was enabled]({{vote_url}}/vote/178) in August 2024. Now LDO
   holders [can delegate]({{vote_url}}/vote/delegation) on Aragon & Snapshot. The delegated LDO amounts and delegates'
   activity can be viewed on the [Lido Delegation Public Dashboard](https://dune.com/lido/lido-delegations)."
 - scorecard-attribute: "There’s a way for operators to permissionlessly enter and leave the set"
@@ -122,8 +122,8 @@ rows:
 - scorecard-attribute: "Governance has significant safeguards"
   categories: "Governance"
   self-assessment: "Good"
-  comments: "Governance includes open discussion, LDO voting (off-chain and on-chain), and
-  a [Dual Governance]({{vote_url}}/dg) challenge window for stETH holders. On-chain voting runs in two phases:
+  comments: "Governance includes open discussion, LDO voting (offchain and onchain), and
+  a [Dual Governance]({{vote_url}}/dg) challenge window for stETH holders. Onchain voting runs in two phases:
   the main vote, then an objection period for 'against' votes only. Tokenholders can override their delegates' votes at
   any time by voting directly. Dual Governance lets stETH holders delay execution and exit before contentious proposals
   are enacted. This process balances different interests and provides strong safeguards that protect the protocol from
@@ -191,7 +191,7 @@ rows:
   self-assessment: "Okay"
   comments: "[Public Delegate Platform and Delegate Incentivization Program](https://snapshot.box/#/s:lido-snapshot.eth/proposal/0xa502cf80451192672313911ce558e74799626da3b3b66130e21c6cd19707e584)
   were established in August 2024. In Q4, 2025 Lido DAO has 6 delegates with more than 1M LDO delegated to each
-  on-chain, which makes them eligible for incentives. You can
+  onchain, which makes them eligible for incentives. You can
   see [all the public delegates here]({{vote_url}}/vote/delegation)
   and [check delegates' voting participation here](https://dune.com/lido/lido-delegations)."
 - scorecard-attribute: "DAO goals are easily accessible"
